@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- <meta charset="UTF-8"> -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Rajeshwari | Portfolio</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+    
+    <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#internship" class="nav-btn">Internship & Certifications</a></li>
+
+       
+    </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+    <img src="{{ url_for('static', filename='images/image.jpg') }}" 
+         alt="Rajeshwari Annamdas" 
+         class="profile-pic">
+
+    <h1>Hi, I'm <span>Rajeshwari Annamdas</span></h1>
+    <p class="role">Full Stack Python Developer | Flask & MySQL</p>
+
+    <p class="contact-info">
+        📧 rajeshwariannamdas800@gmail.com <br>
+        📞 +91 9177859220
+    </p>
+
+    <div class="social-links">
+        <a href="https://github.com/rajeshwari1294" target="_blank">GitHub</a>
+        <a href="https://www.linkedin.com/in/rajeshwari1294/" target="_blank">LinkedIn</a>
+    </div>
+</section>
+
+
+<!-- ABOUT -->
+<section id="about" class="section">
+    <h2>About Me</h2>
+    <p>
+        I am a Computer Science graduate with hands-on experience in full-stack
+        Python development using Flask and MySQL. I enjoy building secure,
+        scalable web applications and continuously improving my skills.
+    </p>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="section">
+    <h2>Skills</h2>
+    <div class="skill-box">
+        <span>Python</span>
+        <span>Flask</span>
+        <span>HTML</span>
+        <span>CSS</span>
+        <span>JavaScript</span>
+        <span>MySQL</span>
+        <span>Git</span>
+        <span>REST APIs</span>
+    </div>
+</section>
+
+<!-- PROJECTS -->
+<!-- PROJECTS -->
+<section id="projects" class="section">
+    <h2>Projects</h2>
+
+    <!-- Book Store Project -->
+    <div class="project-card">
+        <h3>📚 E-Commerce Book Store</h3>
+
+        <p>
+            A full-stack e-commerce web application built using Flask and MySQL,
+            featuring user authentication, admin product management, email OTP
+            verification, and shopping cart functionality.
+        </p>
+
+        <p><strong>Tech Stack:</strong> Python, Flask, MySQL, HTML, CSS</p>
+
+        <ul>
+            <li>User login & registration with OTP verification</li>
+            <li>Admin dashboard for managing books & inventory</li>
+            <li>Shopping cart with stock management</li>
+            <li>Password reset using email OTP</li>
+        </ul>
+
+        <a href="https://github.com/Rajeshwari1294/ecommerce_bookstore.git"
+           target="_blank"
+           class="project-link">
+           GitHub Repository
+        </a>
+    </div>
+
+    <!-- Notes Manager Project -->
+    <div class="project-card">
+        <h3>📝 Notes Manager Application</h3>
+
+        <p>
+            A secure Flask-based notes management system that allows users
+            to create, edit, delete, and organize notes with file handling
+            and authentication.
+        </p>
+
+        <p><strong>Tech Stack:</strong> Python, Flask, MySQL, HTML, CSS</p>
+
+        <ul>
+            <li>User authentication with OTP verification</li>
+            <li>CRUD operations for notes with file upload/download</li>
+            <li>Search and export functionality for notes</li>
+            <li>Session management and input validation</li>
+        </ul>
+
+        <a href="https://github.com/Rajeshwari1294/notes_manager.git"
+           target="_blank"
+           class="project-link">
+           GitHub Repository
+        </a>
+    </div>
+
+    <!-- ATM Management System Project -->
+    <div class="project-card">
+        <h3>🏦 ATM Management System</h3>
+
+        <p>
+            A banking simulation web application developed using Flask and MySQL
+            that replicates core ATM functionalities with secure transactions.
+        </p>
+
+        <p><strong>Tech Stack:</strong> Python, Flask, MySQL, HTML, CSS</p>
+
+        <ul>
+            <li>Account creation and secure login</li>
+            <li>Deposit, withdrawal, and balance inquiry features</li>
+            <li>Transaction validation and sufficient balance checks</li>
+            <li>Dynamic UI using Jinja2 templates</li>
+        </ul>
+
+        <a href="https://github.com/Rajeshwari1294/atm_app.git"
+           target="_blank"
+           class="project-link">
+           GitHub Repository
+        </a>
+    </div>
+
+</section>
+
+
+<!-- INTERNSHIP & CERTIFICATIONS -->
+<section id="internship" class="section">
+    <h2>Internship & Certifications</h2>
+
+    <div class="internship-card">
+        <h3>Python Developer Intern – Elevate Labs</h3>
+        <p class="duration">Aug 2025 – Sep 2025</p>
+        <ul>
+            <li>Worked on Python applications including CLI Calculator and To-Do List</li>
+            <li>Built REST APIs using Flask</li>
+            <li>Developed portfolio website and image resizing tool</li>
+            <li>Hands-on experience with Git & GitHub</li>
+        </ul>
+
+        <img src="{{ url_for('static', filename='images/elevate_labs_certificate.jpg') }}"
+             alt="Elevate Labs Certificate"
+             class="certificate-img">
+    </div>
+
+    <div class="internship-card">
+        <h3>Python Full Stack Development – Codegnan Institute</h3>
+        <p class="duration">Apr 2025 – Sep 2025</p>
+        <ul>
+            <li>Covered Python, Flask, HTML, CSS, JavaScript</li>
+            <li>Worked with MySQL and full-stack project development</li>
+            <li>Built real-world web applications</li>
+        </ul>
+
+        <img src="{{ url_for('static', filename='images/codegnan_certificate.jpg') }}"
+             alt="Codegnan Certificate"
+             class="certificate-img">
+    </div>
+</section>
+
+
+
+
+
+<footer>
+    <p>© 2025 Rajeshwari Annamdas</p>
+</footer>
+
+</body>
+</html>
